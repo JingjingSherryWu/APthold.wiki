@@ -14,7 +14,9 @@ As illustrated in the graph below. The program first identifies a local minimum 
 <img src="https://user-images.githubusercontent.com/42477063/71564949-d964f080-2a76-11ea-8494-bd45caf6c63a.png">
 
 For some action potentials, Methold I failed to find the action potential threshold. In these instances, Method VII is used. The maximum curvature is identified using the following equation as described in Sekerli M et al., 2004.
+
 <img src="https://user-images.githubusercontent.com/42477063/71561676-9e979400-2a47-11ea-86f1-79fc94e5386f.png" width="300">
+
 In the latest version, Method III is also added. 
 From Sekerli M et al., 2004:
 "Method III specifies the voltage threshold as the membrane potential corresponding to a positive crossing of a predetermined value of the first derivative of the membrane potential trajectory."
